@@ -262,7 +262,7 @@ Ustanovenie upravuje **spôsob, intervaly a techniku merania teploty** pri dosú
 
 **Odsek 4** usmerňuje výber miest merania – najmä tam, kde pri rannom zapnutí dosušovacieho zariadenia vychádza para alebo kde cítiť zápach prehriatej hmoty. **Odsek 5** obsahuje výnimku pre seno a slamu lisované a balené v plastovom obale, ktoré sa môžu uskladňovať aj na voľnom priestranstve bez merania teploty; bezpečnostnú vzdialenosť však treba určiť podľa prílohy č. 2.
 
-Podľa § 11 sa ustanovenie nevzťahuje na samostatne stojace sklady rastlín a stohy do objemu 100 m3.
+Povinnosti merania teploty podľa tohto paragrafu sa v zmysle § 11 neuplatnia pri samostatne stojacich skladoch rastlín a stohoch s objemom do 100 m3.
 
 Príklad: Sklad s dvomi sekciami musí mať pri dennom meraní v prvom mesiaci najmenej dvanásť meracích miest (šesť v každej sekcii); výsledky sa zapisujú do skladového denníka podľa § 10.
 
@@ -296,7 +296,7 @@ Ustanovenie zavádza **skladový denník** pre sklady rastlín. Podľa **odseku 
 
 **Odsek 3** pripúšťa, aby sa v skladoch s automatickým elektronickým meraním a zaznamenávaním výsledky merania nahradili záznamom zariadenia. Ostatné náležitosti (napríklad údaje o uskladnení či kontrole teplomera) však treba viesť naďalej. **Odsek 4** určuje uchovávaciu lehotu – jeden rok po skončení posledného merania teploty.
 
-Podľa § 11 sa ustanovenie nevzťahuje na samostatne stojace sklady rastlín a stohy do objemu 100 m3. Paralelnú úpravu pre sklady tuhých palív obsahuje § 18.
+Ani povinnosť viesť skladový denník sa podľa § 11 nevzťahuje na samostatne stojace sklady rastlín a stohy s objemom do 100 m3. Paralelnú úpravu pre sklady tuhých palív obsahuje § 18.
 
 ### § 11
 
